@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SamaLcd.Core/SamaLcd.Core.csproj" />
+    <Project Path="src/SamaLcd.Cli/SamaLcd.Cli.csproj" />
+    <Project Path="src/SamaLcd.Themes/SamaLcd.Themes.csproj" />
+    <Project Path="src/SamaLcd.App/SamaLcd.App.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "name": "Demo AIO",
+  "width": 480,
+  "height": 480,
+  "background": "#0B1020",
+  "elements": [
+    {
+      "type": "arc", "name": "CPU load ring",
+      "x": 20, "y": 20, "diameter": 440, "thickness": 22,
+      "startAngle": 225, "sweep": 270,
+      "color": "#00D2FF", "gradientColor": "#B04DFF", "trackColor": "#1E2A44", "roundCaps": true,
+      "data": { "source": "CPULOAD" }
+    },
+    {
+      "type": "arc", "name": "GPU load ring",
+      "x": 62, "y": 62, "diameter": 356, "thickness": 10,
+      "startAngle": 225, "sweep": 270,
+      "color": "#7CFF6B", "gradientColor": "#FFD23F", "trackColor": "#1E2A44", "roundCaps": true,
+      "data": { "source": "GPULOAD" }
+    },
+    {
+      "type": "text", "name": "CPU label", "x": 240, "y": 118, "align": "center",
+      "text": "CPU", "font": { "family": "Segoe UI", "size": 34, "bold": true, "color": "#8FA3C8", "letterSpacing": 6 }
+    },
+    {
+      "type": "text", "name": "CPU temp", "x": 240, "y": 160, "align": "center",
+      "font": { "family": "Segoe UI", "size": 110, "bold": true, "color": "#FFFFFF", "gradientColor": "#7FD8FF" },
+      "data": { "source": "CPUTEMP" }
+    },
+    {
+      "type": "text", "name": "CPU load", "x": 240, "y": 300, "align": "center",
+      "font": { "family": "Segoe UI", "size": 30, "color": "#00D2FF" },
+      "prefix": "LOAD ",
+      "data": { "source": "CPULOAD" }
+    },
+    {
+      "type": "text", "name": "GPU temp", "x": 240, "y": 345, "align": "center",
+      "font": { "family": "Segoe UI", "size": 30, "color": "#7CFF6B" },
+      "prefix": "GPU ",
+      "data": { "source": "GPUTEMP" }
+    },
+    {
+      "type": "text", "name": "Time", "x": 240, "y": 400, "align": "center",
+      "font": { "family": "Segoe UI", "size": 26, "color": "#8FA3C8" },
+      "data": { "source": "TIME", "sub": "h:m" }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# build output
+bin/
+obj/
+out/
+dist/
+
+# local tooling / editor
+.vs/
+.vscode/
+.mcp.json
+*.user
+__pycache__/
+
+# SamaSpy traffic captures and analysis (contain your own themes/images)
+captures/
+captures_summary.txt
+*.cap.bin
